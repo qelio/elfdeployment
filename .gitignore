@@ -1,0 +1,15 @@
+# Manim outputs
+media/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
